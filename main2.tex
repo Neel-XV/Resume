@@ -1,6 +1,6 @@
 %-------------------------
 % Resume in Latex
-% Author : Jake Gutierrez
+% Author : Neel Bhadkamkar
 % Based off of: https://github.com/sb2nov/resume
 % License : MIT
 %------------------------
@@ -20,26 +20,12 @@
 \usepackage{tabularx}
 \input{glyphtounicode}
 
-
-%----------FONT OPTIONS----------
-% sans-serif
-% \usepackage[sfdefault]{FiraSans}
-% \usepackage[sfdefault]{roboto}
-% \usepackage[sfdefault]{noto-sans}
-% \usepackage[default]{sourcesanspro}
-
-% serif
-% \usepackage{CormorantGaramond}
-% \usepackage{charter}
-
-
 \pagestyle{fancy}
-\fancyhf{} % clear all header and footer fields
+\fancyhf{}
 \fancyfoot{}
 \renewcommand{\headrulewidth}{0pt}
 \renewcommand{\footrulewidth}{0pt}
 
-% Adjust margins
 \addtolength{\oddsidemargin}{-0.5in}
 \addtolength{\evensidemargin}{-0.5in}
 \addtolength{\textwidth}{1in}
@@ -52,12 +38,10 @@
 \raggedright
 \setlength{\tabcolsep}{0in}
 
-% Sections formatting
 \titleformat{\section}{
   \vspace{-4pt}\scshape\raggedright\large
 }{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
 
-% Ensure that generate pdf is machine readable/ATS parsable
 \pdfgentounicode=1
 
 %-------------------------
@@ -117,7 +101,45 @@
 
 %-----------PROFESSIONAL SUMMARY-----------
 \section{Professional Summary}
-  \small{Results-driven Data Engineer with \textbf{4+ years} of experience designing, implementing, and optimizing enterprise-scale data pipelines and ETL processes. Expertise in transforming billions of records into actionable insights using cloud platforms and big data frameworks. Proven track record in improving performance, reducing costs, and automating manual processes in retail analytics environments.}
+  \small{Results-driven Senior Data Engineer with \textbf{4+ years} of experience architecting and optimizing enterprise-scale data pipelines, ETL processes, and cloud-native data platforms. Deep expertise in Databricks, Apache Airflow, and Azure data services, with a strong track record of delivering high-throughput pipelines, driving platform migrations, and building robust data governance frameworks. Skilled at transforming complex business requirements into scalable technical solutions that generate measurable performance gains across large-scale retail environments.}
+
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Programming \& Query Languages}{: Python, SQL (T-SQL, MySQL), PySpark, Spark SQL} \\
+     \textbf{Data Engineering}{: ETL/ELT, Data Pipelines, Data Warehousing, Data Modeling, Schema Design} \\
+     \textbf{Big Data \& Cloud}{: Azure Data Services, Azure Databricks, Delta Lake, Apache Airflow, MS SQL Server} \\
+     \textbf{Performance Optimization}{: Query Tuning, Data Pipeline Optimization, Resource Management} \\
+     \textbf{Reporting \& Visualization}{: MicroStrategy, Power BI} \\
+     \textbf{Data Quality \& Governance}{: Data Lineage, Data Validation, Unity Catalog}
+    }}
+ \end{itemize}
+
+
+%-----------EXPERIENCE-----------
+\section{Professional Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Infosys Limited}{Jan 2022 -- Present}
+      {Senior Data Engineer (Technology Analyst)}{India}
+      
+      \resumeItemListStart
+        \resumeItem{Contributing as technical lead for a team of \textbf{4 engineers} supporting a major retail chain with \textbf{2,000+ stores} across North America, driving end-to-end design and delivery of enterprise-scale data pipelines}
+        \resumeItem{Spearheaded complete application redesign from legacy systems to the Databricks platform, re-engineering core business logic, data workflows, and integration patterns to achieve \textbf{60\%} faster execution times}
+        \resumeItem{Architected and implemented high-throughput data pipelines processing billions of rows daily using Databricks and Apache Airflow, cutting processing time by \textbf{35\%}}
+        \resumeItem{Drove migration to Databricks Unity Catalog, establishing a robust data governance framework and ensuring streamlined compliance processes for sensitive customer data}
+        \resumeItem{Built advanced data aggregation pipelines in Databricks to surface key business metrics spanning sales performance, employee productivity analysis, and tax compliance reporting}
+        \resumeItem{Developed real-time executive dashboards using MicroStrategy, delivering actionable insights that shaped strategic decisions across multi-billion dollar operations}
+        
+        \resumeItem{Consolidated disparate vendor data systems into a unified data platform, enabling comprehensive cross-functional analytics across business units}
+        \resumeItem{Optimized complex SQL queries and Spark jobs, achieving \textbf{40\%} faster execution times and significant infrastructure cost savings}
+        \resumeItem{Engineered automated monitoring systems that eliminated \textbf{21 hours} of weekly manual tasks using Azure Databricks, Spark SQL, and Apache Airflow}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
 
 
 %-----------EDUCATION-----------
@@ -127,43 +149,6 @@
       {Savitribai Phule Pune University}{Pune, Maharashtra, India}
       {Bachelor of Engineering in Computer Engineering, GPA: 7.52/10.0}{April 2021}
   \resumeSubHeadingListEnd
-
-
-%-----------EXPERIENCE-----------
-\section{Professional Experience}
-  \resumeSubHeadingListStart
-
-    \resumeSubheading
-      {Infosys Limited}{Jan 2022 -- Present}
-      {Data Engineer (Technology Analyst)}{India}
-      \resumeItemListStart
-        \resumeItem{Collaborated on data engineering initiatives for a major retail chain with 1,800+ stores across North America}
-        \resumeItem{Architected and implemented high-throughput data pipelines processing billions of rows daily using Databricks and Apache Airflow, reducing processing time by \textbf{35\%}}
-        \resumeItem{Modernized legacy infrastructure by migrating critical pipelines from SQL Server Agent Jobs and SSIS Packages to Databricks, achieving \textbf{60\%} faster execution times}
-        \resumeItem{Spearheaded complete application process redesign from legacy systems to Databricks platform, re-engineering core business logic, data workflows, and integration patterns to support enterprise-scale operations}
-        \resumeItem{Optimized complex SQL queries and Spark jobs, resulting in \textbf{40\%} faster execution times and significant cost savings}
-        \resumeItem{Developed advanced data aggregation pipelines in Databricks to produce key business metrics for store performance evaluation, employee productivity analysis, and tax compliance reporting}
-        \resumeItem{Supported migration to Databricks Unity Catalog, establishing robust data governance framework and ensuring streamlined compliance processes for sensitive customer data}
-        \resumeItem{Integrated disparate vendor data systems into unified data platform, enabling comprehensive cross-functional analytics}
-        \resumeItem{Delivered real-time executive reports using MicroStrategy, providing actionable insights that influenced strategic decisions for multi-billion dollar operations}
-        \resumeItem{Mentored \textbf{4 junior engineers} while developing automated monitoring system, eliminating \textbf{21 hours} of weekly manual tasks using Azure Databricks, Spark SQL, and Apache Airflow}
-      \resumeItemListEnd
-
-  \resumeSubHeadingListEnd
-
-
-%-----------TECHNICAL SKILLS-----------
-\section{Technical Skills}
- \begin{itemize}[leftmargin=0.15in, label={}]
-    \small{\item{
-     \textbf{Programming \& Query Languages}{: Python, SQL (T-SQL, MySQL), PySpark, Spark SQL} \\
-     \textbf{Data Engineering}{: ETL/ELT, Data Pipelines, Data Warehousing, Data Modeling, Schema Design} \\
-     \textbf{Big Data \& Cloud}{: Azure Data Services, Azure Databricks, Delta Lake, Apache Airflow, MS SQL Server, SQL Server Management Studio} \\
-     \textbf{Performance Optimization}{: Query Tuning, Data Pipeline Optimization, Resource Management} \\
-     \textbf{Reporting \& Visualization}{: MicroStrategy, Power BI} \\
-     \textbf{Data Quality \& Governance}{: Data Validation, Data Lineage, Unity Catalog, Compliance}
-    }}
- \end{itemize}
 
 
 %-----------CERTIFICATIONS-----------
